@@ -28,7 +28,7 @@ The core operating model is simple: declare topology, define intent, validate ou
 - `ceos-2dc-4s4l`: two data centers, each 4-spine/4-leaf, connected with constrained DCI links.
 - `nokia-sr-mpls`: large Nokia SR OS service provider lab set (work in progress, multiple topology stages).
 
-See [Lab-Catalog.md](Lab-Catalog.md) for a quick comparison.
+See [Lab-Catalog.md](https://github.com/leofurtadonyc/containerlab/wiki/7.-Lab-Catalog) for a quick comparison.
 
 ## Start Here
 
