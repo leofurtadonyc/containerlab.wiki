@@ -4,6 +4,14 @@ Welcome to the documentation hub for this repository.
 
 This project is a production-minded network engineering lab platform built on Containerlab. It focuses on realistic data center and service provider scenarios, with a strong emphasis on repeatable workflows, intent-driven validation, and drift-aware operations.
 
+## Active Development Notice
+
+This repository evolves quickly. Labs, automation behavior, and documentation are regularly updated.
+
+- Pull changes frequently: `git pull`
+- Re-run validation after updates
+- Treat documentation and automation outputs together as operational truth
+
 ## Project Overview
 
 The repository combines three major building blocks:
@@ -26,10 +34,10 @@ See [Lab-Catalog.md](Lab-Catalog.md) for a quick comparison.
 
 If you are new to this project or to Containerlab, use this sequence:
 
-1. [Start-Here.md](Start-Here.md)
-2. [Installation-and-Environment-Setup.md](Installation-and-Environment-Setup.md)
-3. [Quick-Start.md](Quick-Start.md)
-4. [Repository-Concepts.md](Repository-Concepts.md)
+1. [Start-Here.md](https://github.com/leofurtadonyc/containerlab/wiki/2.-Start-Here)
+2. [Installation-and-Environment-Setup.md](https://github.com/leofurtadonyc/containerlab/wiki/3.-Installation-and-Environment-Setup)
+3. [Quick-Start.md](https://github.com/leofurtadonyc/containerlab/wiki/4.-Quick-Start)
+4. [Repository-Concepts.md](https://github.com/leofurtadonyc/containerlab/wiki/5.-Repository-Concepts)
 
 This path takes you from first principles to your first validated lab run.
 
@@ -37,13 +45,13 @@ This path takes you from first principles to your first validated lab run.
 
 If you already run labs regularly, use this path:
 
-1. [Automation-Framework.md](Automation-Framework.md)
-2. [How-To-Guides.md](How-To-Guides.md)
-3. [Troubleshooting.md](Troubleshooting.md)
+1. [Automation-Framework.md](https://github.com/leofurtadonyc/containerlab/wiki/6.-Automation-Framework)
+2. [How-To-Guides.md](https://github.com/leofurtadonyc/containerlab/wiki/9.-How-To-Guides.md)
+3. [Troubleshooting.md](https://github.com/leofurtadonyc/containerlab/wiki/11.-Troubleshooting.md)
 4. Lab deep dives:
-   - [Lab-ceos-4s4l.md](Lab-ceos-4s4l.md)
-   - [Lab-ceos-2dc-4s4l.md](Lab-ceos-2dc-4s4l.md)
-   - [Lab-nokia-sr-mpls.md](Lab-nokia-sr-mpls.md)
+   - [Lab-ceos-4s4l.md](https://github.com/leofurtadonyc/containerlab/blob/main/ceos-4s4l/README.md)
+   - [Lab-ceos-2dc-4s4l.md](https://github.com/leofurtadonyc/containerlab/blob/main/ceos-4s4l/README.md)
+   - [Lab-nokia-sr-mpls.md](https://github.com/leofurtadonyc/containerlab/blob/main/ceos-4s4l/README.md)
 
 ## Recommended Learning Paths
 
@@ -57,12 +65,4 @@ Start with `ceos-2dc-4s4l` and focus on service boundaries and DCI policy behavi
 
 ### Automation-focused path
 
-Start with [Automation-Framework.md](Automation-Framework.md), then use [How-To-Guides.md](How-To-Guides.md) to add or adapt intent files and checks.
-
-## Active Development Notice
-
-This repository evolves quickly. Labs, automation behavior, and documentation are regularly updated.
-
-- Pull changes frequently: `git pull`
-- Re-run validation after updates
-- Treat documentation and automation outputs together as operational truth
+Start with [Automation-Framework.md](https://github.com/leofurtadonyc/containerlab/wiki/6.-Automation-Framework), then use [How-To-Guides.md](https://github.com/leofurtadonyc/containerlab/wiki/9.-How-To-Guides.md) to add or adapt intent files and checks.
